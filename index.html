@@ -192,8 +192,17 @@
 
             <div class="carousel-track-outer">
                             <div class="carousel-track" id="carousel-track">
-                
-                <!-- Card 1: iyashicoded --> 
+
+                <!-- Card 0: groundwork -->
+                <div class="project-mini" data-project="groundwork">
+                  <img src="images/groundwork.jpg" alt="groundwork homepage in dark mode, with the headline 'learn how you can work with ai, one tutorial at a time' and a search box" />
+                  <div class="project-mini-body">
+                    <h3>groundwork</h3>
+                    <p>step-by-step ai tutorials helping women and marginalized genders close the ai adoption gap. a team project at cherry on tech.</p>
+                  </div>
+                </div>
+
+                <!-- Card 1: iyashicoded -->
                 <div class="project-mini" data-project="iyashicoded"> 
                   <img src="images/portfolio.jpg" alt="iyashicoded developer portfolio" /> 
                   <div class="project-mini-body"> 
@@ -439,7 +448,34 @@
          PROJECT MODALS
          ══════════════════════════════════════════════════════════ -->
     
-    <!-- iyashicoded --> 
+    <!-- groundwork -->
+    <div class="modal-overlay" id="modal-groundwork" role="dialog" aria-modal="true" aria-label="groundwork project">
+      <div class="modal">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <img src="images/groundwork.jpg" alt="groundwork homepage in dark mode, with the headline 'learn how you can work with ai, one tutorial at a time' and a search box" />
+        <div class="modal-body">
+          <h3>groundwork</h3>
+          <p class="modal-short">free, step-by-step ai tutorials for real work tasks, built to help women and people of marginalized genders close the ai adoption gap. built by slumber squad at cherry on tech, where i was the squad's developer.</p>
+          <p class="modal-long">took groundwork from figma to production alongside a designer and a ux writer. built a data-driven react app where every work area, tutorial, and search result is generated from content files, so the team can add a tutorial without touching a component. rebuilt the whole site from the final mvp designs and switched from hash routing to real page addresses with the history api, taking sa11y from 9–29 errors per page to 0. with no qa tester on the squad, i wrote our own playwright tests for keyboard paths, routing, 200% zoom, and forced colors, and shipped with 0 axe-core violations on every page in light and dark mode. also set up the repo, netlify deploy previews, the contributing guide, and the squad's bug tracking workflow.</p>
+          <div class="modal-tags">
+            <span class="modal-tag">react</span>
+            <span class="modal-tag">vite</span>
+            <span class="modal-tag">tailwindcss</span>
+            <span class="modal-tag">accessibility</span>
+            <span class="modal-tag">wcag 2.2 aa</span>
+            <span class="modal-tag">playwright</span>
+            <span class="modal-tag">netlify</span>
+            <span class="modal-tag">team project</span>
+          </div>
+          <div class="modal-actions">
+            <a href="https://slumber-squad.netlify.app" class="btn-live">live</a>
+            <a href="https://github.com/cherryontech/slumber-squad" class="btn-code">code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- iyashicoded -->
     <div class="modal-overlay" id="modal-iyashicoded" role="dialog" aria-modal="true" aria-label="iyashicoded project"> 
       <div class="modal"> 
         <button class="modal-close" aria-label="Close">✕</button> 
